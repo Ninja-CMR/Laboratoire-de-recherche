@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #2C3E50;
+  --accent: #E67E22;
+  --secondary: #BDC3C7;
+}
+
+body {
+  @apply font-body bg-gray-50 text-primary overflow-x-hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-title font-bold;
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-indust;
+}
+
+.glitch-text {
+  position: relative;
+  display: inline-block;
+}
+
+/* Custom scrollbar for industrial feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-primary-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-accent;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-accent-light;
+}
